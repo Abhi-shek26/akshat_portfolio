@@ -15,7 +15,6 @@ const References = () => {
       institution: "Indian Institute of Technology (IIT) Indore",
       email: "mtanveer@iiti.ac.in",
       website: "https://mtanveer.profiles.iiti.ac.in/phd.php",
-      phone: "+91 9413259268",
     },
     {
       name: "Dr. Bibekananda Maji",
@@ -24,7 +23,6 @@ const References = () => {
       institution: "Indian Institute of Technology (IIT) Indore",
       email: "bmaji@iiti.ac.in",
       website: "https://sites.google.com/site/bibekiithri87/",
-      phone: "+91 8511869294",
     },
   ];
 
@@ -89,10 +87,6 @@ const References = () => {
                       <Globe className="w-4 h-4 text-accent" />
                       Website
                     </a>
-                    <div className="flex items-center gap-2 text-foreground">
-                      <Phone className="w-4 h-4 text-accent" />
-                      {ref.phone}
-                    </div>
                   </div>
                 </div>
               </motion.div>
